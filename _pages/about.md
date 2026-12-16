@@ -8,11 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a Research Associate in Statistics at the University of Bath. I am interested in using statistics to solve real-world problems, particularly in environmental and public health. My research interests include changepoint analysis, dimension reduction, and Bayesian modelling.
+I am a Research Associate in Statistics at the University of Bath. I have previously worked at Lancaster University and the University of Nottingham (where I also did my PhD). My work uses statistics to solve real-world problems, particularly in environmental and public health. My research interests include changepoint analysis, dimension reduction, and Bayesian modelling.
 
-My current research, as part of the Centre of Excellence in Water-Based Early Warning Systems for Health Protection [(CWBE)](https://cwbe.ac.uk/), focuses on statistics for wastewater-based epidemiology, in collaboration with colleagues in chemistry, life sciences, psychology and engineering.
-
-I have previously worked on projects including post-selection inference for changepoint detection, and mapping urban deprivation using multiple data sources. More details can be found under the [Research](https://rachelcarrington.github.io/research/) tab.
+My current research, as part of the Centre of Excellence in Water-Based Early Warning Systems for Health Protection [(CWBE)](https://cwbe.ac.uk/), focuses on statistics for wastewater-based epidemiology, in collaboration with colleagues in chemistry, life sciences, psychology and engineering. My previous projects have included developing computationally efficient methods for post-selection inference in changepoint detection, and mapping urban deprivation in Tanzania using multiple data sources -- more details can be found under the [Research](https://rachelcarrington.github.io/research/) tab.
 
 Contact: rjc204 (at) bath.ac.uk
 
